@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+                <opml version="2.0">
+                    <head>
+                        <title>OPML Feeds</title>
+                    </head>
+                    <body>
+                        <outline text="https://johnpaulbrammer.substack.com/feed/" title="https://johnpaulbrammer.substack.com/feed/" type="rss" xmlUrl="https://johnpaulbrammer.substack.com/feed/" htmlUrl="https://johnpaulbrammer.substack.com/feed/" />
+                        <outline text="https://montanafreepress.org/feed/" title="https://montanafreepress.org/feed/" type="rss" xmlUrl="https://montanafreepress.org/feed/" htmlUrl="https://montanafreepress.org/feed/" />
+                        <outline text="https://www.wired.com/feed/rss" title="https://www.wired.com/feed/rss" type="rss" xmlUrl="https://www.wired.com/feed/rss" htmlUrl="https://www.wired.com/feed/rss" />
+                        <outline text="https://www.havehashad.com/feed" title="https://www.havehashad.com/feed" type="rss" xmlUrl="https://www.havehashad.com/feed" htmlUrl="https://www.havehashad.com/feed" />
+                        <outline text="https://www.thenation.com/feed/" title="https://www.thenation.com/feed/" type="rss" xmlUrl="https://www.thenation.com/feed/" htmlUrl="https://www.thenation.com/feed/" />
+                        <outline text="https://lithub.com/feed/" title="https://lithub.com/feed/" type="rss" xmlUrl="https://lithub.com/feed/" htmlUrl="https://lithub.com/feed/" />
+                        <outline text="https://harpers.org/feed" title="https://harpers.org/feed" type="rss" xmlUrl="https://harpers.org/feed" htmlUrl="https://harpers.org/feed" />
+                    </body>
+                </opml>
